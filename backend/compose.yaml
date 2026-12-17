@@ -1,0 +1,13 @@
+name: autostream
+services:
+  db:
+    image: postgres:17-alpine
+    ports: ["127.0.0.1:5447:5432"]
+    environment:
+      POSTGRES_DB: autostream
+      POSTGRES_USER: autostream
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    volumes:
+      - data:/var/lib/postgresql/data
+volumes:
+  data:

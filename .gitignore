@@ -1,0 +1,46 @@
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+application-local.*
+application-*.local.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# User content and database backups
+uploads/
+backups/
+pgdata/
+*.dump
+*.sql.gz
+*.backup
+
+# Maven, Java and Vite
+target/
+out/
+*.class
+hs_err_pid*
+*.hprof
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Logs and local tools
+*.log
+*.log.*
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+Desktop.ini

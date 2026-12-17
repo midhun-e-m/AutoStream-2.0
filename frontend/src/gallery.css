@@ -1,0 +1,144 @@
+.photo-editor {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #414141;
+  border-radius: 10px;
+}
+.photo-add {
+  cursor: pointer;
+  position: relative;
+  justify-content: center;
+  background: #303030;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  overflow: hidden;
+}
+.photo-add:focus-within {
+  outline: 2px solid white;
+}
+.photo-add input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.photo-editor p {
+  font-size: 12px;
+  text-align: center;
+}
+.photo-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(122px, 100%), 1fr));
+  gap: 10px;
+}
+.photo-list > div {
+  position: relative;
+}
+.photo-list img {
+  aspect-ratio: 1.5;
+  border-radius: 7px;
+}
+.photo-list b,
+.stage output {
+  position: absolute;
+  background: #101010dc;
+  color: white;
+  padding: 4px 9px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+.photo-list b {
+  top: 5px;
+  left: 5px;
+}
+.photo-list > div > div,
+.thumbs {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  margin-top: 5px;
+}
+.photo-list button,
+.gallery button {
+  padding: 0;
+  background: #111b;
+  color: white;
+}
+.photo-list button {
+  padding: 7px;
+  flex: 1;
+}
+.photo-list button:hover,
+.gallery button:hover {
+  background: #bd0811;
+}
+.gallery .stage {
+  position: relative;
+  background: #090909;
+  touch-action: pan-y;
+}
+.gallery .stage img {
+  object-fit: contain;
+  background: #090909;
+}
+.gallery .enlarge {
+  width: 100%;
+  cursor: zoom-in;
+}
+.stage .enlarge svg {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  filter: drop-shadow(0 1px 3px #000);
+}
+.gallery .stage button:not(.enlarge) {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.gallery .stage .prev {
+  left: 10px;
+}
+.gallery .stage .next {
+  right: 10px;
+}
+.gallery .stage button.close {
+  top: 28px;
+  right: 12px;
+}
+.stage output {
+  bottom: 8px;
+  right: 10px;
+}
+.thumbs {
+  flex-wrap: wrap;
+  padding: 4px 8px;
+}
+.thumbs button {
+  border: 2px solid transparent;
+  overflow: hidden;
+}
+.thumbs button[aria-pressed="true"] {
+  border-color: var(--red);
+}
+.thumbs img {
+  width: 57px;
+  height: 40px;
+}
+.gallery dialog {
+  width: min(95vw, 1440px);
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+}
+.gallery dialog::backdrop {
+  background: #000d;
+}
+.gallery dialog .stage img {
+  height: 85dvh;
+}
